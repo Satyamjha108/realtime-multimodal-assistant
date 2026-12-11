@@ -1,0 +1,7 @@
+{
+  "vad_to_stt_ms": 0.034,
+  "frame_sample_ms": 0.192,
+  "vlm_ttft_ms": 0.054,
+  "barge_in_cancel_ms": 0.044,
+  "peak_ram_mb": 33.8
+}
