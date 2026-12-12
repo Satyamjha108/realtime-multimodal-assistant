@@ -80,3 +80,15 @@ Measured locally on Apple Silicon (`benchmarks/results.json`):
 ---
 
 Crafted by **Satyam Kumar** ([@Satyamjha108](https://github.com/Satyamjha108)) · Released under the MIT License.
+
+---
+
+## Visual Architecture & Reproducible Benchmarks
+
+![Architecture Diagram](assets/architecture.svg)
+
+![Benchmark Output](assets/demo_output.svg)
+
+```bash
+python scripts/benchmark.py   # regenerates benchmarks/results.json
+```
